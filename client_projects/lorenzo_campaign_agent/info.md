@@ -2,8 +2,8 @@
 title: "Lorenzo: AI Campaign Strategy Builder"
 slug: lorenzo-campaign-agent
 role: ML Engineer @ Adludio (LLM backends & Lambda APIs, campaign automation)
-summary: "At Adludio: a chat-first campaign builder that takes advertisers from a rough idea to structured, pre-targeted drafts without long static forms, on the mobile ad stack."
-outcome: "Faster setup for advertisers, and campaign managers spend less time cleaning briefs once campaigns are in flight."
+summary: "At Adludio: advertisers describe a campaign in chat and get a structured, pre-targeted draft on the mobile ad stack."
+outcome: "Advertisers reach a usable draft in one session. Campaign managers spend less time cleaning briefs after launch."
 
 stack:
   - LLMs
@@ -19,30 +19,30 @@ date: 2024
 
 # Lorenzo: AI Campaign Strategy Builder
 
-> Built at **Adludio (London)** as an ML Engineer. Lorenzo streamlines campaign creation: instead of wrestling with rigid forms, advertisers describe goals in chat and the product assembles a coherent strategy (brief, segments, and suggested targeting) before anything goes live.
+> Built at Adludio in London while I was an ML engineer. Advertisers describe the campaign in chat. Lorenzo returns a brief, segments, and suggested targeting before anything goes live.
 
-**Scope:** backend & AI integration, covering LLM prompt design, structured outputs, AWS Lambda APIs, and wiring into the existing campaign UI.
+Scope: LLM prompts, structured outputs, AWS Lambda APIs, and the connection into the existing campaign UI.
 
 ## The problem
 
-Campaign setup relied on a long static form. Advertisers often submitted thin or inconsistent briefs, and problems surfaced only after campaigns were running. Managers then chased clients for clarification: slow for clients and expensive for the team.
+Campaign setup was a long static form. Advertisers often sent thin or inconsistent briefs, and the gaps showed up after the campaign was already running. Managers then went back to the client. That was slow for the client and expensive for the team.
 
 ## What I built
 
-A chat-first campaign builder that automates the early setup path:
+A chat builder for the early setup path:
 
-1. **Guided brief capture.** Natural-language messages are checked in real time; the model rejects vague or off-topic input and asks for specifics so the campaign definition stays usable.
-2. **Structured strategy.** From a short description it infers industry, product context, and implied audience (e.g. American football in Europe vs generic "sports").
-3. **Targeting suggestions.** Age bands, interest groups, and keyword clusters are proposed as editable defaults, then flow into the platform's targeting model when accepted, making campaign creation faster and more consistent.
+1. Guided brief capture. Messages are checked as they come in. The model rejects vague or off-topic input and asks for the missing detail so the campaign definition stays usable.
+2. Structured strategy. From a short description it infers industry, product context, and audience. American football in Europe is not the same request as generic "sports".
+3. Targeting suggestions. Age bands, interest groups, and keyword clusters are editable defaults. When someone accepts them, they land in the platform's targeting model.
 
 ## Architecture
 
-- **LLM layer:** prompt templates with strict schemas for validation, context extraction, and suggestions, with retries when the model violates the schema.
-- **API:** serverless Python on AWS Lambda for the chat flow, session state, and stable JSON contracts for the frontend.
-- **Integration:** embedded in the existing management UI so approved segments land directly in the live campaign configuration.
+- LLM layer: prompt templates with strict schemas for validation, context extraction, and suggestions. If the model breaks the schema, the call retries.
+- API: serverless Python on AWS Lambda for the chat flow, session state, and a stable JSON contract for the frontend.
+- Integration: the chat sits in the existing management UI, so approved segments go into the live campaign configuration.
 
 ## Outcome
 
-Less back-and-forth after onboarding: advertisers moved from idea to a validated, pre-targeted draft campaign in one session instead of email threads and form revisions. Managers spent less time cleaning bad briefs post-launch.
+Advertisers got from an idea to a checked, pre-targeted draft in one session. Managers spent less time repairing briefs after launch.
 
 [Watch the demo (Google Drive)](https://drive.google.com/file/d/1ZIvLmUBAwKuz2etdoRIEhRgkyS9SR5As/view?usp=sharing)

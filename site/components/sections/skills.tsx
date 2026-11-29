@@ -10,11 +10,10 @@ export function Skills() {
         <div className="mb-12">
           <p className="eyebrow">03: Skills</p>
           <h2 className="h2">
-            What I work with <span className="text-[var(--accent)]">every day</span>
+            Tools I <span className="text-[var(--accent)]">use</span>
           </h2>
           <p className="lead mt-4">
-            The tools I reach for first, by layer. Primary stack is highlighted, and
-            everything here has shipped to production.
+            Grouped by layer. The highlighted groups are the ones I use most.
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

@@ -9,11 +9,11 @@ export function Experience() {
         <div className="mb-12">
           <p className="eyebrow">02: Experience</p>
           <h2 className="h2">
-            Where I&apos;ve <span className="text-[var(--accent)]">shipped impact</span>
+            Where I&apos;ve <span className="text-[var(--accent)]">worked</span>
           </h2>
           <p className="lead mt-4">
-            Production ML and full-stack delivery across ad-tech, health AI, and advertiser
-            tooling: modeling, LLM pipelines, and React dashboards.
+            Full-time work in ads and health, and now Tasklet. The work is models,
+            LLM pipelines, and the apps around them.
           </p>
         </div>
 

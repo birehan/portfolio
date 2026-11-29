@@ -2,8 +2,8 @@
 title: "Automated Storyboard Synthesis for Digital Advertising"
 slug: automated-storyboard-synthesis
 role: ML Engineer (10 Academy project)
-summary: "ML solution that automated storyboard creation for digital ads by combining EDA on creative assets, YOLO object detection, and image generation."
-outcome: "Cut storyboard production time from a week to a few hours, enabling faster delivery in a competitive market."
+summary: "Turns ad concepts and assets into storyboards with EDA on the creatives, YOLO object detection, and image generation."
+outcome: "Storyboard production dropped from about a week to a few hours."
 stack:
   - Python
   - YOLO
@@ -19,22 +19,22 @@ date: "Feb 2024"
 
 # Automated Storyboard Synthesis for Digital Advertising
 
-**Storyboard production dropped from about a week to a few hours.** A 10 Academy project that automates turning ad concepts and assets into storyboards for digital campaigns.
+A 10 Academy project that turns ad concepts and assets into storyboards. Production dropped from about a week to a few hours.
 
 ## The problem
 
-Agencies build storyboards by hand for every campaign concept: slow, repetitive, and a bottleneck in a market where turnaround speed wins pitches.
+Agencies draw storyboards by hand for each campaign concept. That step is slow, and it repeats on every pitch.
 
 ## What I built
 
-- **EDA on creative assets** to understand the formats, objects, and layouts that make up real ad creatives.
-- **YOLO object detection** to identify and place creative elements from source assets.
-- **An image-generation step** that assembles concept frames into a coherent storyboard aligned to the brief.
-- **An end-to-end pipeline** that takes concept inputs and produces storyboard frames.
+- EDA on creative assets, to see the formats, objects, and layouts in real ads.
+- YOLO object detection to find elements in the source assets and place them.
+- An image-generation step that assembles concept frames into a storyboard that follows the brief.
+- A pipeline from the concept inputs to the storyboard frames.
 
 ## Result
 
-What took roughly a week of manual work compressed into a few hours, letting the team iterate on more concepts per pitch. Full write-up on Medium.
+Work that took about a week by hand fit into a few hours, so the team could try more concepts per pitch. The full write-up is on Medium.
 
 ## Stack
 

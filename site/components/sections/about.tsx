@@ -7,20 +7,18 @@ export function AboutBio() {
   return (
     <div className="prose-content">
       <p>
-        I&apos;m {site.name.split(" ")[0]}, a full-stack AI engineer with 4+ years of
-        experience building production products where AI is wired in end-to-end:
-        Next.js frontends, async FastAPI backends, and the RAG pipelines and LLM
-        agents behind them. I shipped Al-Shalawi, a bilingual Arabic/English legal
-        platform, from database and API through the RTL UI and a RAG drafting
-        assistant. Before that I built pricing and revenue tooling at The COOL
-        Company, and an LLM pipeline at Adludio that cut concept iteration time
-        roughly in half.
+        I&apos;m {site.name.split(" ")[0]}. I co-founded Tasklet, and I build the
+        product there. Before that I built a floor-price model at The COOL Company
+        that raised revenue 7%, and an LLM pipeline at Adludio that cut concept
+        time roughly in half. I also built Al-Shalawi, a bilingual Arabic and
+        English legal platform, from the database and API through the RTL interface
+        and a RAG drafting assistant.
       </p>
       <p>
-        I own the whole slice: frontend, backend, model, and the evaluation glue
-        that makes teams trust what ships. That sits on a Software Engineering
-        degree (AI stream), 1,000+ competitive problems through A2SV, and
-        valedictorian at 10 Academy Cohort A.
+        I build the frontend, the backend, and the model, and the evals that show
+        whether a change should ship. I studied software engineering (AI stream) at
+        Addis Ababa University, solved 1,000+ algorithm problems through A2SV, and
+        finished first in 10 Academy Cohort A.
       </p>
     </div>
   );
@@ -33,8 +31,7 @@ export function About() {
         <div className="max-w-3xl">
           <p className="eyebrow">06: About</p>
           <h2 className="h2">
-            Engineer first,{" "}
-            <span className="text-[var(--accent)]">AI second.</span>
+            Co-founder at <span className="text-[var(--accent)]">Tasklet.</span>
           </h2>
           <div className="mt-6">
             <AboutBio />

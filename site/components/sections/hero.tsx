@@ -37,12 +37,13 @@ export function Hero() {
         <h1 className="h1-hero mb-6">
           {site.name}, <span className="text-[var(--accent)]">{site.role}</span>
           <br />
-          shipping AI products end-to-end.
+          co-founder at Tasklet.
         </h1>
 
         <p className="lead mb-6 max-w-2xl">
-          {site.tagline} Recent wins: a 7% revenue lift from an AI floor-price
-          model at The COOL Company, and a bilingual RAG legal platform live in
+          I build the product at Tasklet. Before that, a floor-price model at The
+          COOL Company raised revenue 7%, an LLM pipeline at Adludio cut concept
+          time roughly in half, and Al-Shalawi, a bilingual legal platform, is in
           production.
         </p>
 

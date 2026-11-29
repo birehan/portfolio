@@ -12,11 +12,10 @@ export function Services() {
         <div className="mb-12 max-w-3xl">
           <p className="eyebrow">04: Work with me</p>
           <h2 className="h2">
-            Three ways I deliver <span className="text-[var(--accent)]">for clients</span>
+            Contract <span className="text-[var(--accent)]">work</span>
           </h2>
           <p className="lead mt-4">
-            Engagements I take on most often. Each is scoped to ship something real
-            into production, not a prototype or a slide deck.
+            The contract work I take most often. Each one goes into production.
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">

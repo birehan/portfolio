@@ -9,7 +9,7 @@ import { site, canonical } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Services: AI Backend, RAG & LLM Builds, Automation",
-  description: `Contract engagements with ${site.name}, ${site.role}: production FastAPI/Python AI backends, RAG and LLM product builds with pgvector, and n8n / voice / chatbot automation shipped end-to-end.`,
+  description: `Contract work with ${site.name}, ${site.role}: FastAPI and Python backends, RAG and LLM products with pgvector, and n8n, voice, and chatbot automation.`,
   alternates: { canonical: canonical("/services") },
 };
 
@@ -27,12 +27,11 @@ export default function ServicesPage() {
       <header className="max-w-3xl mb-12">
         <p className="eyebrow">Contract work</p>
         <h1 className="h1 mb-5">
-          Select <span className="text-[var(--accent)]">contract engagements</span>
+          Contract <span className="text-[var(--accent)]">work</span>
         </h1>
         <p className="lead text-lg">
-          My focus is full-time AI/ML roles, but I take on a few contract
-          engagements too. Each is scoped to ship something real into production,
-          not a prototype.
+          I work full time at Tasklet and still take a few contracts. Each one
+          goes into production.
         </p>
       </header>
 

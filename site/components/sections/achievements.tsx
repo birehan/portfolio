@@ -11,7 +11,7 @@ export function Achievements() {
         <div className="mb-12 max-w-3xl">
           <p className="eyebrow">05: Achievements & education</p>
           <h2 className="h2">
-            Recognition and <span className="text-[var(--accent)]">academic record</span>
+            Awards and <span className="text-[var(--accent)]">education</span>
           </h2>
         </div>
 

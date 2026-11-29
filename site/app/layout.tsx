@@ -160,7 +160,7 @@ const personJsonLd = {
   ],
   worksFor: {
     "@type": "Organization",
-    name: "The COOL Company",
+    name: "Tasklet",
   },
   hasOccupation: {
     "@type": "Occupation",

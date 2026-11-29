@@ -26,8 +26,7 @@ export function Footer() {
               {site.name}
             </Link>
             <p className="mt-3 text-sm text-[var(--muted)] max-w-sm leading-relaxed">
-              {site.role}. Building production AI systems for product teams and research
-              groups.
+              {site.role}. Co-founder at Tasklet.
             </p>
             <div className="mt-4 flex items-center gap-1">
               <a

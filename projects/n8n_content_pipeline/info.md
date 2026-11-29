@@ -2,8 +2,8 @@
 title: "n8n Content Pipeline: Topic to Published SEO Article in Under 4 Minutes"
 slug: n8n-content-pipeline
 role: Sole Automation Engineer · AI Workflow Architect
-summary: "Self-hosted n8n pipeline triggered by one Telegram command. Six stages: parallel research, SEO analysis, a multi-agent Writer/Critic/Refiner loop, Claude QA, and final scoring."
-outcome: "Topic-to-publish dropped from ~18 hours to 3–4 minutes; replaced 15+ hrs/week of manual work."
+summary: "Self-hosted n8n pipeline triggered by one Telegram command. Six stages: parallel research, SEO analysis, a Writer/Critic/Refiner loop, Claude QA, and a final score."
+outcome: "A topic goes from trigger to a published article in 3 to 4 minutes, down from about 18 hours. That replaced 15+ hours a week of manual work."
 stack:
   - n8n (self-hosted)
   - Docker (10 containers)
@@ -20,15 +20,15 @@ date: 2025
 
 # n8n Content Pipeline: Topic to Published SEO Article in Under 4 Minutes
 
-**Role:** Sole Automation Engineer
-**Stack:** n8n (self-hosted), Docker, PostgreSQL, SearXNG, Firecrawl, OpenAI, OpenRouter (Claude), DataForSEO, Telegram Bot API
-**Status:** functional prototype; the core pipeline works end-to-end, with some production gaps noted below.
+Role: sole automation engineer.
+Stack: n8n (self-hosted), Docker, PostgreSQL, SearXNG, Firecrawl, OpenAI, OpenRouter (Claude), DataForSEO, Telegram Bot API.
+Status: the core pipeline runs from trigger to files. It is a working prototype.
 
-## What It Does
+## What it does
 
-An automated content pipeline that takes a community name and URL and produces a researched, SEO-optimized, editorially reviewed article, delivered as Markdown and HTML via Telegram, in under 4 minutes. It handles web research, scraping, SEO keyword analysis, AI writing with an iterative critic/refiner loop, multi-layer QA, and delivery. No human touches the content between trigger and output.
+One community name and URL go in. A researched SEO article comes out as Markdown and HTML on Telegram, in under 4 minutes. The pipeline does web research, scraping, keyword analysis, a writer/critic/refiner loop, QA, and delivery. Nobody edits the draft between the command and the files.
 
-## Architecture Overview
+## Architecture
 
 ```
 Trigger (Webhook or Telegram Bot)
@@ -56,32 +56,22 @@ Trigger (Webhook or Telegram Bot)
         └── Quality Gate → retry full pipeline up to 2x on failure
 ```
 
-Six n8n workflows orchestrated by a parent workflow, plus a standalone Telegram bot workflow for triggering via chat.
+Six n8n workflows run under a parent workflow, plus a Telegram bot workflow that starts a run from chat.
 
 ## Infrastructure
 
-Everything runs in Docker via a single `docker-compose.yml`, a 10-container stack (n8n, PostgreSQL/pgvector, SearXNG + Redis, Firecrawl with Playwright + Redis + RabbitMQ + Postgres). No external SaaS for scraping or search; only API keys for AI models and SEO data. Services communicate over a private bridge network, and health checks ensure startup ordering.
+Everything runs in Docker from one `docker-compose.yml`: 10 containers (n8n, PostgreSQL/pgvector, SearXNG and Redis, Firecrawl with Playwright, Redis, RabbitMQ, and Postgres). Search and scraping are self-hosted. The paid calls are the model APIs and the SEO data. Services share a private bridge network, and health checks set the startup order.
 
-## AI Model Strategy
+## Models
 
-The split is deliberate: **GPT-4o** handles structured extraction (research synthesis, SEO keyword clustering) where speed and reliable JSON matter, and **Claude Sonnet** (via OpenRouter) handles the editorial work (writing, critic scoring, refinement, QA, and final scoring) where writing quality matters.
+GPT-4o does the structured extraction (research synthesis and keyword clustering), where speed and valid JSON matter. Claude Sonnet, through OpenRouter, does the writing, critic scores, rewrites, QA, and the final score.
 
-## Key Engineering Decisions
+## Engineering choices
 
-- **Quality gates with retry logic:** every stage has a gate; failures retry that stage up to 2x, and a Stage 6 failure restarts the pipeline with failure context appended.
-- **Writer/Critic/Refiner loop:** the Writer drafts, the Critic scores across dimensions (JSON), and if the average is under 5/10 the Refiner rewrites, looping up to 3 times with a last-chance refiner at the end.
-- **State restoration pattern:** dedicated "Restore Data" nodes re-inject pipeline state after each Telegram progress update, since n8n passes data linearly.
-- **Self-hosted search and scraping:** SearXNG and Firecrawl are self-hosted to avoid rate limits and per-request costs, trading infra complexity for unlimited scraping at zero marginal cost.
+- Every stage has a quality gate. A failure retries that stage up to 2 times. A Stage 6 failure restarts the pipeline with the failure context attached.
+- The writer drafts, the critic scores dimensions as JSON, and if the average is under 5/10 the refiner rewrites. The loop runs up to 3 times, with one last refiner pass at the end.
+- "Restore Data" nodes put the pipeline state back after each Telegram progress message, because n8n passes data in a line.
+- SearXNG and Firecrawl run on our servers, which avoids per-request search and scrape fees and the vendor rate limits.
+- External calls use `continueOnFail`. JSON parse failures fall back to a second parse, and failure context is passed into the retry.
 
-## Skills Demonstrated
-
-- **n8n workflow design:** sub-workflow orchestration, webhook triggers, quality gates, retries, and state management across branching paths.
-- **Multi-model AI orchestration:** routing task types to appropriate LLMs, structured JSON prompting, and fallback parsing.
-- **Docker infrastructure:** a 10-service compose stack with health checks, dependency ordering, shared networking, and volume persistence.
-- **SEO automation:** DataForSEO integration, keyword volume analysis, SERP competitor analysis, and intent classification.
-- **Editorial automation:** iterative critic/refiner pattern, multi-dimensional scoring, and plagiarism/fact checking.
-- **Error handling:** `continueOnFail` on external calls, JSON parse fallbacks, and failure context propagation.
-
----
-
-*Built as a freelance project. The pipeline consistently produces 1,500–2,500 word SEO articles from a single community URL, with research, keyword targeting, and editorial QA all automated in under 4 minutes.*
+A single community URL produces a 1,500 to 2,500 word SEO article. This was a freelance project.

@@ -12,11 +12,11 @@ export function SideProjects({ projects }: { projects: Project[] }) {
         <div className="mb-12 max-w-3xl">
           <p className="eyebrow">04: Side projects & research</p>
           <h2 className="h2">
-            ML experiments and <span className="text-[var(--accent)]">open-source research</span>
+            Experiments and <span className="text-[var(--accent)]">write-ups</span>
           </h2>
           <p className="lead mt-4">
-            LLM fine-tuning, RAG architectures, and ML pipelines. Most include a
-            Medium write-up and GitHub source.
+            LLM fine-tuning, RAG, and ML pipelines. Most have a Medium article and
+            a GitHub repo.
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">

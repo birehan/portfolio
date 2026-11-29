@@ -37,7 +37,7 @@ export default function ResumePage() {
             {site.name}&apos;s <span className="text-[var(--accent)]">CV</span>
           </h1>
           <p className="lead text-lg">
-            Full professional history, skills, and achievements, kept up to date.
+            Experience, skills, education, and awards.
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -54,9 +54,6 @@ export default function ResumePage() {
         <ResumeHeader />
         <ResumeSection title="Summary">
           <p className="text-sm leading-relaxed text-[var(--muted)] print:text-black">
-            <span className="text-[var(--text)] font-medium print:text-black">
-              4+ years of software / AI engineering.
-            </span>{" "}
             {site.longDescription}
           </p>
         </ResumeSection>

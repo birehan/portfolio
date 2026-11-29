@@ -9,7 +9,7 @@ import { site, canonical } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Writing: RAG, LLMs, Fine-tuning & Production AI",
-  description: `Articles and engineering notes by ${site.name} on RAG and agentic RAG, LLM fine-tuning, evaluation, and shipping production AI systems with FastAPI and Next.js.`,
+  description: `Articles by ${site.name} on RAG, LLM fine-tuning, evaluation, FastAPI, and Next.js.`,
   alternates: { canonical: canonical("/writing") },
 };
 
@@ -33,11 +33,10 @@ export default function WritingPage() {
       <header className="max-w-3xl mb-12">
         <p className="eyebrow">Writing</p>
         <h1 className="h1 mb-5">
-          Notes on shipping <span className="text-[var(--accent)]">production AI</span>
+          <span className="text-[var(--accent)]">Articles</span>
         </h1>
         <p className="lead text-lg">
-          Writing about RAG, fine-tuning, LLM architecture, and the operational
-          work that keeps AI systems running in production.
+          RAG, fine-tuning, evaluation, and what it takes to keep the systems running.
         </p>
       </header>
 

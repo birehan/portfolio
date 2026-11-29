@@ -12,12 +12,21 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
+    company: "Tasklet",
+    role: "Co-founder and Full-Stack AI Engineer",
+    location: "Belfast, United Kingdom (Remote)",
+    start: "Jan 2026",
+    end: "Present",
+    current: true,
+    track: "full-time",
+    bullets: ["I co-founded Tasklet and build the product."],
+  },
+  {
     company: "The COOL Company",
     role: "AI/ML Engineer",
     location: "New York, USA (Remote)",
     start: "May 2025",
-    end: "Present",
-    current: true,
+    end: "Nov 2025",
     track: "full-time",
     stack: [
       "Python",
@@ -30,8 +39,8 @@ export const experience: Experience[] = [
       "Model Deployment",
     ],
     bullets: [
-      "7% revenue increase from an AI floor-price prediction system (LightGBM) that optimizes pricing per ad request for DSPs.",
-      "86%+ accuracy on a client revenue-forecasting system built from scraped domain data, PageSpeed and WHOIS signals, historical performance, and LLM-generated features.",
+      "Built a LightGBM floor-price model that sets a price per ad request for DSPs. Revenue went up 7%.",
+      "Built a daily revenue forecast from scraped domain data, PageSpeed, WHOIS, past performance, and features written by an LLM. Accuracy was above 86%.",
     ],
   },
   {
@@ -43,23 +52,23 @@ export const experience: Experience[] = [
     track: "full-time",
     stack: ["Python", "PyTorch", "DCN v2", "LTR", "LLMs"],
     bullets: [
-      "~16% KPI lift from an automated pacing algorithm that pairs predictive modeling with real-time bid adjustments.",
-      "~10% engagement lift and ~5% CTR/CPA improvement from a creative scoring system (historical performance + LLMs) that ranks variants before spend.",
-      "Cut creative ideation time roughly in half with an LLM pipeline that generates on-brand ad concepts.",
-      "~15% conversion lift and ~10% margin lift from an inventory scoring model (DCN v2 + learning-to-rank) that tunes bids across publishers, formats, and devices.",
+      "Built a pacing algorithm that sets daily and hourly budget limits from a forecast, then adjusts bids while the campaign runs. KPIs improved about 16%.",
+      "Built a creative scoring system that ranks ad variants from past performance and an LLM before spend. Engagement rose about 10%, and CTR and CPA improved about 5%.",
+      "Built an LLM pipeline that writes on-brand ad concepts from the brand guidelines, the product, and the campaign goals. Ideation time dropped by about half.",
+      "Built an inventory scoring model (DCN v2 and learning-to-rank) that tunes bids across publishers, formats, and devices. Conversions rose about 15%, and margin rose about 10%.",
     ],
   },
   {
     company: "Eskalate S.C.",
-    role: "AI Software Engineer · Team Lead",
+    role: "AI Software Engineer",
     location: "Addis Ababa, Ethiopia",
-    start: "Mar 2022",
+    start: "Apr 2022",
     end: "Apr 2024",
     track: "full-time",
     stack: ["Llama 3", "AI Agents", "Python", "Next.js"],
     bullets: [
-      "Led a cross-functional team of 18 to launch HakimHub, a first-of-its-kind AI-powered medical recommendation platform, coordinating planning and delivery through Jira.",
-      "Fine-tuned a Llama 3-based chatbot using AI agents for personalized symptom assessments and follow-ups, integrated with tooling to query doctors and hospitals.",
+      "Led a team of 18 to launch HakimHub, Ethiopia's first medical information recommendation system. We planned and tracked the work in Jira.",
+      "Fine-tuned a Llama 3 chatbot that asks follow-up questions about symptoms and looks up doctors and hospitals.",
     ],
   },
 ];
@@ -144,7 +153,7 @@ export const services: Service[] = [
   {
     title: "AI Backend Engineering",
     description:
-      "Production FastAPI / Python backends for AI products with clean architecture, async DB, auth, observability, and cloud deploy.",
+      "FastAPI and Python backends for AI products: async database access, auth, logs, and a Cloud Run or Docker deploy.",
     deliverables: [
       "FastAPI service with async SQLAlchemy + PostgreSQL",
       "Auth (JWT / OAuth / OTP), RBAC, encryption",
@@ -156,7 +165,7 @@ export const services: Service[] = [
   {
     title: "RAG · LLM Product Build",
     description:
-      "End-to-end LLM features: prompt design, RAG pipelines with pgvector, multi-provider routing, structured outputs, and feedback loops.",
+      "LLM features from the prompt through retrieval with pgvector, routing across model providers, structured outputs, and a check on the answers.",
     deliverables: [
       "pgvector / Pinecone retrieval with proper similarity floors",
       "Multi-provider LLM gateway (OpenAI / Claude / Gemini)",
@@ -168,7 +177,7 @@ export const services: Service[] = [
   {
     title: "Automation · Agents (n8n, voice, chat)",
     description:
-      "Self-hosted n8n pipelines, AI voice receptionists, WhatsApp / Messenger bots, and lead-capture flows, wired into your stack.",
+      "Self-hosted n8n pipelines, voice agents, and WhatsApp or Messenger bots, connected to the systems you already run.",
     deliverables: [
       "n8n workflows (self-hosted Docker stack)",
       "Vapi + Twilio voice agents",
@@ -190,30 +199,34 @@ export const achievements: Achievement[] = [
   {
     title: "10 Academy Cohort A, Valedictorian (with Distinction)",
     detail:
-      "Top of leaderboard in a 6-month intensive Machine Learning, Generative AI, Data Engineering, and Web3 program. Less than 4% of applicants completed.",
+      "Finished first in a 6-month program in machine learning, generative AI, data engineering, and Web3. Fewer than 4% of applicants completed it.",
     year: "2024",
   },
   {
     title: "2nd Place, A2SV Champions League",
-    detail:
-      "Competed against 500+ students; champions-league format with 32 finalists.",
+    detail: "500+ students entered. 32 reached the final.",
     year: "2023",
     link: "https://www.linkedin.com/feed/update/urn:li:activity:7131236120503177216/",
   },
   {
     title: "3rd Place, Collegiate Programming Contest (EtCPC)",
-    detail: "Out of 80+ teams from universities across the region.",
+    detail: "More than 80 university teams from across Ethiopia. We solved eight problems.",
     year: "2023",
     link: "https://www.linkedin.com/feed/update/urn:li:activity:7112032415274926080/",
   },
   {
+    title: "3rd Place, A2SV Internship Finals ($1,250)",
+    detail: "Awarded by Eskalate for HakimHub, a health recommendation system.",
+    year: "2023",
+  },
+  {
     title: "Top Problem Solver, A2SV G4 Camp II",
-    detail: "Solved every camp coding challenge; 1st place top problem-solver certificate.",
+    detail: "Solved every coding challenge in the camp.",
     year: "2023",
   },
   {
     title: "Winner, DevFest 2022 Hackathon",
-    detail: "Hosted by Google Developers Group.",
+    detail: "Hosted by Google Developers Group Addis Ababa.",
     year: "2022",
   },
 ];
@@ -229,7 +242,7 @@ export type Education = {
 
 export const education: Education[] = [
   {
-    institution: "AAU",
+    institution: "Addis Ababa University",
     degree: "BSc in Software Engineering (AI Stream)",
     start: "Oct 2019",
     end: "Jun 2024",
@@ -264,7 +277,7 @@ export const articles: Article[] = [
   {
     title: "Contract Advisor RAG: building a high-precision legal expert LLM app",
     excerpt:
-      "How I pushed a contract Q&A RAG system to 87% relevance with semantic chunking, hybrid retrieval, and a real evaluation loop instead of vibes.",
+      "A contract Q&A system I took to 87% relevance with semantic chunking, hybrid retrieval, and a labelled evaluation set.",
     date: "2024-02-01",
     url: "https://medium.com/@birehanzewdie4/contract-advisor-rag-towards-building-a-high-precision-legal-expert-llm-app-560c4776370c",
     tags: ["RAG", "LLMs", "Evaluation"],
@@ -272,7 +285,7 @@ export const articles: Article[] = [
   {
     title: "Fine-tuning Llama 2 for Amharic embeddings and text generation",
     excerpt:
-      "Enabling quality embeddings and generation for a low-resource language, then wiring the model into a RAG-based Amharic ad-copy builder.",
+      "Fine-tuned Llama 2 for Amharic embeddings and generation, then used the model in a RAG ad-copy builder.",
     date: "2024-05-01",
     url: "https://medium.com/@birehanzewdie4/llm-finetuning-enabling-quality-embedding-and-text-generation-for-amharic-language-643d55c90d33",
     tags: ["Fine-tuning", "LLMs", "Amharic"],
@@ -280,7 +293,7 @@ export const articles: Article[] = [
   {
     title: "Automated storyboard synthesis for digital advertising",
     excerpt:
-      "Combining EDA on creative assets, YOLO object detection, and image generation to cut storyboard production from a week to a few hours.",
+      "EDA on creative assets, YOLO object detection, and image generation cut storyboard production from about a week to a few hours.",
     date: "2024-02-15",
     url: "https://medium.com/@birehanzewdie4/automated-storyboard-synthesis-for-digital-advertising-78828a34d085",
     tags: ["Computer Vision", "Generative AI", "Ad-Tech"],
@@ -288,7 +301,7 @@ export const articles: Article[] = [
   {
     title: "Revolutionizing data analysis with a Redash chatbot add-on",
     excerpt:
-      "An agentic RAG add-on that turns natural-language questions into SQL against existing Redash dashboards, so users chat with their data.",
+      "An add-on that turns a plain-language question into SQL against existing Redash dashboards.",
     date: "2024-01-01",
     url: "https://medium.com/@birehanzewdie4/revolutionizing-data-analysis-with-redash-chatbot-add-on-5f0e63187343",
     tags: ["Agentic RAG", "LLMs", "Analytics"],

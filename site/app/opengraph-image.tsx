@@ -113,7 +113,7 @@ export default async function OG() {
               display: "flex",
             }}
           >
-            Shipping AI products end-to-end: frontend, backend, and the models.
+            Co-founder at Tasklet. I build the frontend, the backend, and the model.
           </div>
         </div>
         <div

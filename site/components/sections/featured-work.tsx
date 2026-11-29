@@ -13,11 +13,11 @@ export function FeaturedWork({ projects }: { projects: Project[] }) {
           <div>
             <p className="eyebrow">01: Selected work</p>
             <h2 className="h2">
-              Production systems that <span className="text-[var(--accent)]">shipped</span>
+              Work in <span className="text-[var(--accent)]">production</span>
             </h2>
             <p className="lead mt-4">
-              End-to-end AI products, owned from frontend and backend through RAG,
-              agents, and cloud deploy. Shipped and running for real users.
+              AI products I took from the interface and the API through retrieval,
+              agents, and deploy. People are using them.
             </p>
           </div>
           <Link

@@ -3,9 +3,9 @@ export const site = {
   initials: "BZ",
   role: "Full-Stack AI Engineer",
   tagline:
-    "I build and ship production AI products end-to-end: RAG and LLM agents, FastAPI backends, and Next.js frontends.",
+    "Co-founder at Tasklet. I build AI products from the Next.js frontend through the FastAPI backend and the model.",
   longDescription:
-    "Full-Stack AI Engineer with 4+ years shipping production LLM and ML products, from frontend to backend to the cloud infra that keeps them running.",
+    "Full-stack AI engineer with 4+ years on production LLM and ML products. I co-founded Tasklet and build the product, from the frontend to the backend and the servers that run it.",
   email: "birehananteneh4@gmail.com",
   /** E.164; used for display and wa.me links */
   whatsapp: "+251982070195",
