@@ -41,10 +41,10 @@ export function Hero() {
         </h1>
 
         <p className="lead mb-6 max-w-2xl">
-          I build the product at Tasklet. Before that, a floor-price model at The
-          COOL Company raised revenue 7%, an LLM pipeline at Adludio cut concept
-          time roughly in half, and Al-Shalawi, a bilingual legal platform, is in
-          production.
+          I co-founded Tasklet and build production AI systems for small and mid-size
+          teams in legal, hospitality, and operations. Before that I set DSP floor
+          prices at The COOL Company, built bid and pacing models at Adludio, and
+          the HakimHub backend at Eskalate.
         </p>
 
         <p className="mb-8 max-w-2xl text-sm text-[var(--muted)]">

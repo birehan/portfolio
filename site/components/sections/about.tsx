@@ -7,10 +7,12 @@ export function AboutBio() {
   return (
     <div className="prose-content">
       <p>
-        I&apos;m {site.name.split(" ")[0]}. I co-founded Tasklet, and I build the
-        product there. Before that I built a floor-price model at The COOL Company
-        that raised revenue 7%, and an LLM pipeline at Adludio that cut concept
-        time roughly in half. I also built Al-Shalawi, a bilingual Arabic and
+        I&apos;m {site.name.split(" ")[0]}. I co-founded Tasklet in January 2026.
+        We build production AI systems for small and mid-size teams in legal,
+        hospitality, and operations, from the first client call through handover.
+        Before that I was an AI/ML engineer at The COOL Company, a machine learning
+        engineer at Adludio, and an AI software engineer at Eskalate, where I built
+        the HakimHub backend. I also built Al-Shalawi, a bilingual Arabic and
         English legal platform, from the database and API through the RTL interface
         and a RAG drafting assistant.
       </p>
